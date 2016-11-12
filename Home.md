@@ -28,12 +28,12 @@ The requirements for the Argonaut Provider Directory data model were drawn from 
 #### Example Searches
 
 1.  Locate a Provider's Direct address
-    1.  Search Practitioner by [Name] or [Specialty]
+    1.  Search Practitioner by Name or Specialty
     2.  Select appropriate Practitioner
     3.  Retrieve Direct address from Practitioner.role.endpoint
 
 2.  Locate a Provider's phone or fax number at a location
-    1.  Search Practitioner by [Name] or [Speciality][Specialty]
+    1.  Search Practitioner by Name or Specialty
     2.  Select appropriate Practitioner.
     3.  Retrieve Practitioner.role.telecom with Patient.telecom.system=phone|fax
 
@@ -60,11 +60,5 @@ Additional implementation guidance on the use cases and core data elements will 
 
   [IHE Healthcare Provider Directory]: http://ihe.net/uploadedFiles/Documents/ITI/IHE_ITI_Suppl_HPD.pdf
   [ONC Provider Directory Workshop]: https://confluence.oncprojectracking.org/display/PDW/Workshop+Documents
-  [Name]: http://argonautwiki.hl7.org/index.php?title=Practitioner#GET_.5Bbase.5D.2FPractitioner.3Ffamily.3D.5Bstring.5D.26given.3D.5Bstring.5D
-  [Specialty]: http://argonautwiki.hl7.org/index.php?title=Practitioner#GET_.5Bbase.5D.2FPractitioner.3Fspecialty.3D.5Bsystem.5D.7C.5Bcode.5D
-  [Practitioner]: Practitioner "wikilink"
-  [PractitionerRole]: PractitionerRole "wikilink"
-  [Organization]: Organization "wikilink"
-  [Location]: Location "wikilink"
-  [Endpoint]: Endpoint "wikilink"
+
   [Argonaut Provider Directory Connectathon]: 2016_11_Argonaut_Provider_Directory_Connectathon_2 "wikilink"
