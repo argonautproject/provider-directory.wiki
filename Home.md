@@ -46,13 +46,7 @@ Additional implementation guidance on the use cases and core data elements will 
 -   Pushing updates to central directory
 -   Bulk registry download
 
-### Requirements
 
--   [Practitioner]
--   [PractitionerRole]
--   [Organization]
--   [Location]
--   [Endpoint]
 
 ### [Argonaut Provider Directory Connectathon]
 
